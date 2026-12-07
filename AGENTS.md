@@ -33,7 +33,7 @@ The dev-mods folder loads the mod via symlink or `--plugin-dir`; this repo stays
 
 ## Design is the source of truth
 
-The FigCraft file `claude-code-mods` defines how every mod looks. Update the design first, then change the code to match. If code and design disagree, the design wins. Never change a mod's UI in code alone.
+The FigCraft file `design/claude-code-mods.figcraft` (kept in this repo) defines how every mod looks. Update the design first, then change the code to match. If code and design disagree, the design wins. Never change a mod's UI in code alone.
 
 ## Architecture constraints that span files
 
