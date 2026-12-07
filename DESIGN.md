@@ -1,7 +1,7 @@
 # DESIGN.md
 
 Design system for the mods in this repo. It is extracted from the FigCraft file
-`~/Documents/personal/gdrive/figcraft/claude-code-mods.figcraft` (pages: **Design System**, **Designs**).
+`design/claude-code-mods.figcraft` (pages: **Design System**, **Designs**).
 
 **The FigCraft file is the source of truth.** If this document and the file disagree, the file wins.
 Change the design first, then update this document, then change the code. Never change a mod's UI in code alone.

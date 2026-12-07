@@ -2,7 +2,7 @@
 
 ## Add a mod
 
-1. Design first: update the FigCraft file and `DESIGN.md` (see `DESIGN.md`, "Rules for changing the design").
+1. Design first: update `design/claude-code-mods.figcraft` and `DESIGN.md` (see `DESIGN.md`, "Rules for changing the design"). The `.figcraft` file is a zip, so git cannot diff it: for any frame you change, put a PNG of it in the pull request description.
 2. Create `mods/<name>/` (kebab-case; the folder name, `plugin.json` name and marketplace name must match) with `.claude-plugin/plugin.json`, `hooks/`, `README.md`, `CHANGELOG.md` and `LICENSE` (a symlink to `../../LICENSE`).
 3. Copy the shared icon: `cp assets/icon.png mods/<name>/.claude-plugin/icon.png` (a real copy; CI checks it matches).
 4. Add one entry to `.claude-plugin/marketplace.json` (relative `source`, no `version` field) and one row to the mods table in `README.md`.
