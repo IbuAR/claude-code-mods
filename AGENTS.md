@@ -56,7 +56,7 @@ The FigCraft file `claude-code-mods` defines how every mod looks. Update the des
 
 - The repo is a Claude Code marketplace named `ibuar` (`.claude-plugin/marketplace.json`). Installers follow `main`, so `main` holds released code only.
 - Versions are per mod. The only source of truth is `mods/<name>/.claude-plugin/plugin.json` `version`; never put a version in `marketplace.json`.
-- A bump changes `plugin.json` and `mods/<name>/CHANGELOG.md` in one commit. The root `README.md` does not list versions. No tags and no GitHub Releases: merging the bump PR to `main` is the release. Use `scripts/release.sh <mod> <version>` to prepare it.
+- A bump changes `plugin.json` and `mods/<name>/CHANGELOG.md` in one commit. The root `README.md` shows each mod's version only as a dynamic badge that reads `plugin.json`; never type a version there. No tags and no GitHub Releases: merging the bump PR to `main` is the release. Use `scripts/release.sh <mod> <version>` to prepare it.
 - One shared icon: master `assets/icon.png`, byte-identical copy in each mod's `.claude-plugin/`. Change the icon in FigCraft first. No per-mod icons.
 - `LICENSE` lives at the root; mods symlink to it.
 - Pushing and submitting to a directory need the user's go-ahead first.
