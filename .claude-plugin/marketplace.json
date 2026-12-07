@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ibuar",
+  "owner": { "name": "IbuAR" },
+  "description": "Claude Code mods: status line, panes and themes.",
+  "plugins": [
+    {
+      "name": "usage-meter",
+      "source": "./mods/usage-meter",
+      "description": "Shows the model in use, context fill, plan limits and session cost in the Claude Code status line.",
+      "category": "productivity",
+      "keywords": ["status-line", "usage", "context", "cost", "limits"]
+    }
+  ]
+}

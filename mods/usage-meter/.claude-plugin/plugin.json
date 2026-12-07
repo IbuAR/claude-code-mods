@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "usage-meter",
+  "version": "0.1.0",
+  "description": "Shows the model in use, context fill, plan limits and session cost in the Claude Code status line.",
+  "author": { "name": "IbuAR" },
+  "homepage": "https://github.com/IbuAR/claude-code-mods/tree/main/mods/usage-meter",
+  "repository": "https://github.com/IbuAR/claude-code-mods",
+  "license": "MIT",
+  "keywords": ["status-line", "usage", "context", "cost", "limits"],
+  "icon": "./.claude-plugin/icon.png",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "showCost": {
+      "type": "boolean",
+      "title": "Show cost",
+      "description": "Show the session cost estimate (list-rate on a Pro or Max plan).",
+      "default": true
+    }
+  }
+}
